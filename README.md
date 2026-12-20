@@ -1,18 +1,16 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
-<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, AI / Machine Learning Engineer and Software Engineer" width="100%">
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, Software Engineer, Machine Learning Engineer and LLM" width="100%">
 
-I am a Software Engineer and an AI engineer. I build distributed services: APIs, batch pipelines and the tools that keep those systems running.
+I am a Software Engineer, a Machine Learning Engineer and an LLM engineer. I build distributed systems end to end: infrastructure as code, pipelines, operations, observability and monitoring.
 
-On the machine learning side, I train models, publish them and operate the path to production. MLOps sits in that path: reproducible training, serving, evaluation and the cost of keeping a model up.
+LLMs and MLOps follow that same path, from building and training the model to deploy in production. That includes RAG, model routing and function calling.
 
-I am interested in opportunities to work as a Machine Learning Engineer, on teams that take a model from the experiment to the service.
+I am interested in opportunities to work as a Machine Learning Engineer, on teams that take a system from the infrastructure to a model in production.
 
 ## Focus
 
 Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust and SQL. I use C# and .NET where the system is already there.
-
-The current focus on language models is LLMs, RAG, model routing and function calling: how a model is chosen, what context it receives, and which tools it is allowed to call.
 
 ## Selected work
 

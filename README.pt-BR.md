@@ -1,18 +1,16 @@
 **Português (Brasil)** | [English](README.md)
 
-<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, AI / Machine Learning Engineer e Software Engineer" width="100%">
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, Software Engineer, Machine Learning Engineer e LLM" width="100%">
 
-Sou engenheiro de software e de inteligência artificial. Construo serviços distribuídos: APIs, pipelines em lote e as ferramentas que sustentam esses sistemas.
+Sou engenheiro de software, engenheiro de machine learning e de LLMs. Construo sistemas distribuídos de ponta a ponta: infrastructure as code, pipelines, operação, observabilidade e monitoria.
 
-Na camada de machine learning, treino modelos, publico e opero o caminho até produção. O MLOps fica nesse trecho: treino reproduzível, serviço, avaliação e o custo de manter o modelo no ar.
+LLMs e MLOps seguem esse mesmo caminho, da construção e do treinamento do modelo até o deploy em produção. Entram aí RAG, roteamento de modelos e function calling.
 
-Tenho interesse em oportunidades para trabalhar como engenheiro de machine learning, em times que levam o modelo do experimento até o serviço.
+Tenho interesse em oportunidades para trabalhar como engenheiro de machine learning, em times que levam o sistema da infraestrutura até o modelo em produção.
 
 ## Foco
 
 Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust e SQL. Uso C# e .NET quando o sistema já está nessa plataforma.
-
-O foco atual em modelos de linguagem é LLM, RAG, roteamento de modelos e function calling: qual modelo entra, qual contexto ele recebe e quais ferramentas ele pode chamar.
 
 ## Trabalho em destaque
 
