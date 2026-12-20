@@ -1,131 +1,38 @@
-<p align="center">
-  <a href="#">
-    <img align="center" width="280" src="signature-sostenes.png" />
-  </a>
-  <a href="#">
-    <img align="center" width="510" src="banner.gif" />
-  </a>
-</p>
+**English** | [Português (Brasil)](README.pt-BR.md)
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img
-      align="center"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=sostenes198&layout=compact"
-    />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img
-      align="center"
-      height="165"
-      src="https://github-readme-stats.vercel.app/api?username=sostenes198&count_private=true&show_icons=true&custom_title=Github%20Status&hide=issues"
-    />
-  </a>
-</p>
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, AI / Machine Learning Engineer and Software Engineer" width="100%">
 
-## Hi there! <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"></h2>
+I am an AI / Machine Learning Engineer and Software Engineer. I build machine learning systems that can be trained, served and evaluated in the open, and the software around them: APIs, batch pipelines and the tools that keep model cost visible.
 
-### Abstract
+I am aiming at roles where the model and the system are one piece of work. A forecast that loses to a naive baseline, a delay model with an R² near zero, or a routing tool that only saves money when you turn it on, all belong in the write-up. The number is part of the project.
 
-- 👨‍💻 I'm currently working full-time at **<a href="https://www.squadra.com.br/">Squadra Tecnologia</a>**.
-- 🌱 Learning more about and studying: **C#, .NET CORE, Machine Learning, Python, DevOps**.
-- 💙 Interests: :heavy_dollar_sign: finance, investments, :computer: machine learning, artificial intelligence
+## Focus
 
-### Languages and Tools
+Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust and SQL. I use C# and .NET where the system is already there.
 
-<br/>
+## Selected work
 
-<p align="left">
-  <a href="https://docs.microsoft.com/pt-br/dotnet/csharp/" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg"
-      alt="c#"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://dotnet.microsoft.com/" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/dot-net/dot-net-plain-wordmark.svg"
-      alt="dotnet"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.docker.com/" target="_blank">
-    <img
-      src="https://devicons.github.io/devicon/devicon.git/icons/docker/docker-original-wordmark.svg"
-      alt="docker"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg"
-      alt="git"
-      width="40"
-      height="40"
-    />
-  </a>   
-  <a href="https://about.gitlab.com/" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/gitlab/gitlab-original.svg"
-      alt="gitlab"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.python.org/" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg"
-      alt="python"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.rabbitmq.com/" target="_blank">
-    <img
-      src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg"
-      alt="rabbitmq"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img
-      src="https://devicons.github.io/devicon/devicon.git/icons/javascript/javascript-original.svg"
-      alt="javascript"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://nodejs.org/en/" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-plain-wordmark.svg"
-      alt="nodejs"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg"
-      alt="HTML5"
-      width="40"
-      height="40"
-    />
-  </a> 
-  <a href="https://developer.mozilla.org/pt-BR/docs/Archive/CSS3" target="_blank">
-    <img
-      src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg"
-      alt="css3"
-      width="40"
-      height="40"
-    />
-  </a>
-</p>
+**[tokred](https://github.com/sostenes198/tokred)**
+A local tool that measures and reduces the token cost of Claude Code. Hooks, a measure-only proxy and a dashboard. Nothing is rewritten until you turn it on.
 
-### Find me around the web 🌎:
+**[stock-lstm-mlops-aws](https://github.com/sostenes198/stock-lstm-mlops-aws)**
+Next-day price forecast for PETR4 with a stacked LSTM, served on AWS. The published result is that the model does not beat a naive baseline. The engineering around that result is the point.
 
-- 💼 Connecting and sharing professional updates on <a href="https://www.linkedin.com/in/sostenesgsouza/">LinkedIn</a>.
+**[adaptive-experimentation-bandit](https://github.com/sostenes198/adaptive-experimentation-bandit)**
+Contextual bandits with offline evaluation by rejection sampling, a decision API and a small experiment UI.
+
+**[flight-delay-prediction](https://github.com/sostenes198/flight-delay-prediction)**
+Will a US flight be more than 15 minutes late, and by how many minutes if it is. The classifier reaches ROC-AUC 0.67. The regressor barely beats the mean.
+
+**[bovespa-batch-pipeline](https://github.com/sostenes198/bovespa-batch-pipeline)**
+A daily batch path for B3 prices: Airflow to S3, then SQS, Lambda, Glue and Athena. The refined table adds a short moving average and the day's range.
+
+Earlier, in 2013, I built a desktop network that tried to read hand-drawn vowels. The best validation rate in the article is 70%. That project is [here](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres), as academic work.
+
+## Now
+
+I am looking for AI / Machine Learning Engineer work, and I keep shipping the systems above in public.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sostenesgsouza/)
