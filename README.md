@@ -10,6 +10,8 @@ I am interested in opportunities to work as a Machine Learning Engineer, on team
 
 Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust and SQL. I use C# and .NET where the system is already there.
 
+The current focus on language models is LLMs, RAG, model routing and function calling: how a model is chosen, what context it receives, and which tools it is allowed to call.
+
 ## Selected work
 
 **[tokred](https://github.com/sostenes198/tokred)**

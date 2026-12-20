@@ -10,6 +10,8 @@ Tenho interesse em oportunidades para trabalhar como engenheiro de machine learn
 
 Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust e SQL. Uso C# e .NET quando o sistema já está nessa plataforma.
 
+O foco atual em modelos de linguagem é LLM, RAG, roteamento de modelos e function calling: qual modelo entra, qual contexto ele recebe e quais ferramentas ele pode chamar.
+
 ## Trabalho em destaque
 
 **[tokred](https://github.com/sostenes198/tokred)**
