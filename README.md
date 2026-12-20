@@ -6,8 +6,6 @@ I am a Software Engineer, a Machine Learning Engineer and an LLM engineer. I bui
 
 LLMs and MLOps follow that same path, from building and training the model to deploy in production. That includes RAG, model routing and function calling.
 
-I am interested in opportunities to work as a Machine Learning Engineer, on teams that take a system from the infrastructure to a model in production.
-
 ## Focus
 
 Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust and SQL. I use C# and .NET where the system is already there.
@@ -33,7 +31,7 @@ A daily batch path for B3 prices: Airflow to S3, then SQS, Lambda, Glue and Athe
 
 ## Now
 
-I am looking for AI / Machine Learning Engineer work, and I keep shipping the systems above in public.
+I am interested in opportunities to work as a Machine Learning Engineer, and I keep the systems above public.
 
 ## Contact
 

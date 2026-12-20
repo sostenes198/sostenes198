@@ -6,8 +6,6 @@ Sou engenheiro de software, engenheiro de machine learning e de LLMs. Construo s
 
 LLMs e MLOps seguem esse mesmo caminho, da construção e do treinamento do modelo até o deploy em produção. Entram aí RAG, roteamento de modelos e function calling.
 
-Tenho interesse em oportunidades para trabalhar como engenheiro de machine learning, em times que levam o sistema da infraestrutura até o modelo em produção.
-
 ## Foco
 
 Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust e SQL. Uso C# e .NET quando o sistema já está nessa plataforma.
@@ -33,7 +31,7 @@ Caminho batch diário para preços da B3: Airflow até o S3, depois SQS, Lambda,
 
 ## Agora
 
-Estou em busca de trabalho como AI / Machine Learning Engineer, e sigo publicando os sistemas acima.
+Tenho interesse em oportunidades para trabalhar como engenheiro de machine learning, e mantenho os sistemas acima públicos.
 
 ## Contato
 
