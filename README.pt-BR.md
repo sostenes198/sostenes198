@@ -1,6 +1,6 @@
 **Português (Brasil)** | [English](README.md)
 
-<img src="assets/banner.pt-BR.png" alt="Sóstenes Gonçalves de Souza. Engenheiro de software, Machine Learning e LLM. Sistemas distribuídos de ponta a ponta, e MLOps do treino à produção." width="100%">
+<img src="assets/banner.pt-BR.png" alt="Sóstenes Gonçalves de Souza. Engenheiro de software, Machine Learning e LLM. Sistemas distribuídos de ponta a ponta. Machine Learning / IA / MLOps, do treino à produção." width="100%">
 
 Sou engenheiro de software, engenheiro de machine learning e de LLMs. Construo sistemas distribuídos de ponta a ponta: infrastructure as code, pipelines, operação, observabilidade e monitoria.
 

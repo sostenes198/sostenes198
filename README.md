@@ -1,6 +1,6 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
-<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza. Software Engineer, Machine Learning Engineer and LLM. Distributed systems end to end, and MLOps from training to production." width="100%">
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza. Software Engineer, Machine Learning Engineer and LLM. End-to-end distributed systems. Machine Learning / AI / MLOps, from training to production." width="100%">
 
 I am a Software Engineer, a Machine Learning Engineer and an LLM engineer. I build distributed systems end to end: infrastructure as code, pipelines, operations, observability and monitoring.
 
