@@ -27,7 +27,7 @@ Se um voo nos EUA atrasa mais de 15 minutos, e quantos minutos se atrasar. O cla
 **[bovespa-batch-pipeline](https://github.com/sostenes198/bovespa-batch-pipeline)**
 Caminho batch diário para preços da B3: Airflow até o S3, depois SQS, Lambda, Glue e Athena. A tabela refinada acrescenta uma média móvel curta e a amplitude do pregão.
 
-Antes disso, em 2013, construí uma rede de desktop para ler vogais desenhadas à mão. A melhor validação do artigo é 70%. O projeto está [aqui](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres), como trabalho acadêmico.
+**[TCC, 2013](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres).** Aplicativo desktop que usa uma rede neural para ler vogais desenhadas à mão. Melhor validação publicada: 70%.
 
 ## Agora
 

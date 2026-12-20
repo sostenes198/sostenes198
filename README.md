@@ -27,7 +27,7 @@ Will a US flight be more than 15 minutes late, and by how many minutes if it is.
 **[bovespa-batch-pipeline](https://github.com/sostenes198/bovespa-batch-pipeline)**
 A daily batch path for B3 prices: Airflow to S3, then SQS, Lambda, Glue and Athena. The refined table adds a short moving average and the day's range.
 
-Earlier, in 2013, I built a desktop network that tried to read hand-drawn vowels. The best validation rate in the article is 70%. That project is [here](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres), as academic work.
+**[TCC, 2013](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres).** A desktop application that uses a neural network to read hand-drawn vowels. Best published validation: 70%.
 
 ## Now
 
