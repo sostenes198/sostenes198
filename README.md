@@ -1,5 +1,7 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, AI / Machine Learning Engineer and Software Engineer" width="100%">
+
 I am a Software Engineer and an AI engineer. I build distributed services: APIs, batch pipelines and the tools that keep those systems running.
 
 On the machine learning side, I train models, publish them and operate the path to production. MLOps sits in that path: reproducible training, serving, evaluation and the cost of keeping a model up.

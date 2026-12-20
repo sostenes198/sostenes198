@@ -1,5 +1,7 @@
 **Português (Brasil)** | [English](README.md)
 
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza, AI / Machine Learning Engineer e Software Engineer" width="100%">
+
 Sou engenheiro de software e de inteligência artificial. Construo serviços distribuídos: APIs, pipelines em lote e as ferramentas que sustentam esses sistemas.
 
 Na camada de machine learning, treino modelos, publico e opero o caminho até produção. O MLOps fica nesse trecho: treino reproduzível, serviço, avaliação e o custo de manter o modelo no ar.
