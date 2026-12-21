@@ -18,7 +18,7 @@ Engenheiro de IA e Machine Learning, com 8 anos de engenharia de software, mais 
 - **[stock-lstm-mlops-aws](https://github.com/sostenes198/stock-lstm-mlops-aws):** previsão do fechamento de PETR4 servida na AWS com Terraform, CI/CD via OIDC e CloudWatch, avaliada contra uma linha de base ingênua. Keras, FastAPI, ECS Fargate.
 - **[flight-delay-prediction](https://github.com/sostenes198/flight-delay-prediction):** prevê atrasos de voos nos EUA, com leitura honesta das métricas (ROC-AUC 0,67). scikit-learn, LightGBM, FastAPI, Streamlit.
 - **[bovespa-batch-pipeline](https://github.com/sostenes198/bovespa-batch-pipeline):** pipeline diário de preços da B3. Airflow, S3, SQS, Lambda, Glue, Athena.
-- **[TCC](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres):** rede neural que lê vogais desenhadas à mão (UEMG). C#, melhor validação 70%.
+- **[TCC](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres):** rede neural que lê vogais desenhadas à mão (UEMG, 2017). C#, melhor validação 70%.
 
 ## Agora
 
