@@ -22,7 +22,7 @@ Engenheiro de IA e Machine Learning, com 8 anos de engenharia de software, mais 
 
 ## Agora
 
-Busco vagas de engenheiro de IA e de machine learning, no Brasil ou remotas.
+Aberto a oportunidades como engenheiro de IA ou de machine learning, em atuação remota para empresas no Brasil ou no exterior.
 
 ## Contato
 

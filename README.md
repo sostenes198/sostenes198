@@ -22,7 +22,7 @@ AI and Machine Learning Engineer with 8 years in software engineering, 5+ of the
 
 ## Now
 
-Looking for AI Engineer and Machine Learning Engineer roles, in Brazil or remote.
+Open to opportunities as an AI Engineer or Machine Learning Engineer, working remotely for companies in Brazil or abroad.
 
 ## Contact
 
