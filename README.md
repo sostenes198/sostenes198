@@ -1,37 +1,28 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
-<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza. Software Engineer, Machine Learning Engineer and LLM. End-to-end distributed systems. Machine Learning / AI / MLOps, from training to production." width="100%">
+<img src="assets/banner.png" alt="Sóstenes Gonçalves de Souza. AI Engineer, Machine Learning Engineer, Software Engineer. 8 years in software, 5+ in financial systems: payments and real-time anti-fraud. AI agents, ML and MLOps." width="100%">
 
-I am a Software Engineer, a Machine Learning Engineer and an LLM engineer. I build distributed systems end to end: infrastructure as code, pipelines, operations, observability and monitoring.
+AI and Machine Learning Engineer with 8 years in software engineering, 5+ of them in financial systems. I build ML and LLM systems end to end: training, evaluation, serving, infrastructure as code and monitoring.
 
-LLMs and MLOps follow that same path, from building and training the model to deploy in production. That includes RAG, model routing and function calling.
+**Experience:** technology manager at VOLL, on the payments platform (R$ 1M+ a day), where I built a real-time XGBoost fraud score and an internal AI agent that triages and reviews PRs (LangGraph, MCP, RAG). Before that, fraud prevention at XP Inc. (about 15% lower fraud costs) and tech lead at Squadra.
 
-## Focus
+## Stack
 
-Python, PyTorch, scikit-learn, FastAPI, AWS, Terraform, Docker, Rust and SQL. I use C# and .NET where the system is already there.
+**AI and ML:** Python, PyTorch, scikit-learn, XGBoost, LangChain, LangGraph, MCP, RAG, MLflow
+**Platform:** AWS, Azure, Terraform, Docker, Kafka, TypeScript/Node.js, C#/.NET, Rust
 
 ## Selected work
 
-**[tokred](https://github.com/sostenes198/tokred)**
-A local tool that measures and reduces the token cost of Claude Code. Hooks, a measure-only proxy and a dashboard. Nothing is rewritten until you turn it on.
-
-**[stock-lstm-mlops-aws](https://github.com/sostenes198/stock-lstm-mlops-aws)**
-Next-day price forecast for PETR4 with a stacked LSTM, served on AWS. The published result is that the model does not beat a naive baseline. The engineering around that result is the point.
-
-**[adaptive-experimentation-bandit](https://github.com/sostenes198/adaptive-experimentation-bandit)**
-Contextual bandits with offline evaluation by rejection sampling, a decision API and a small experiment UI.
-
-**[flight-delay-prediction](https://github.com/sostenes198/flight-delay-prediction)**
-Will a US flight be more than 15 minutes late, and by how many minutes if it is. The classifier reaches ROC-AUC 0.67. The regressor barely beats the mean.
-
-**[bovespa-batch-pipeline](https://github.com/sostenes198/bovespa-batch-pipeline)**
-A daily batch path for B3 prices: Airflow to S3, then SQS, Lambda, Glue and Athena. The refined table adds a short moving average and the day's range.
-
-**[TCC, 2013](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres).** A desktop application that uses a neural network to read hand-drawn vowels. Best published validation: 70%.
+- **[tokred](https://github.com/sostenes198/tokred):** cuts the token cost of Claude Code with model routing, fail-open hooks and a measure-only proxy. Rust, 1,300+ tests, releases for macOS, Linux and Windows.
+- **[adaptive-experimentation-bandit](https://github.com/sostenes198/adaptive-experimentation-bandit):** picks the next best offer with contextual bandits, evaluated offline, behind an auditable API with an MLflow promote and rollback lifecycle and a RAG assistant. Python, PyTorch, FastAPI.
+- **[stock-lstm-mlops-aws](https://github.com/sostenes198/stock-lstm-mlops-aws):** next-day PETR4 forecast served on AWS with Terraform, OIDC CI/CD and CloudWatch, evaluated against a naive baseline. Keras, FastAPI, ECS Fargate.
+- **[flight-delay-prediction](https://github.com/sostenes198/flight-delay-prediction):** predicts US flight delays, with an honest read of the metrics (ROC-AUC 0.67). scikit-learn, LightGBM, FastAPI, Streamlit.
+- **[bovespa-batch-pipeline](https://github.com/sostenes198/bovespa-batch-pipeline):** daily B3 price pipeline. Airflow, S3, SQS, Lambda, Glue, Athena.
+- **[Undergraduate thesis](https://github.com/sostenes198/TCC-Redes-Neurais-Artificiais-Reconhecimento-de-Caracteres):** a neural network that reads hand-drawn vowels (UEMG, 2017). C#, best validation 70%.
 
 ## Now
 
-I am interested in opportunities to work as a Machine Learning Engineer, and I keep the systems above public.
+Open to opportunities as an AI Engineer or Machine Learning Engineer, working remotely for companies in Brazil or abroad.
 
 ## Contact
 
