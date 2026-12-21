@@ -6,7 +6,8 @@ Software and Machine Learning Engineer with 7+ years building payment, banking a
 
 ## Experience
 
-- **Fintech** (2023 to now). Technology manager for the Banking, FinOps and Integrations platforms. Before that, tech lead of the payments platform used by several products: I led its move to an architecture that serves Banking as a Service and Cards as a Service, and cut production incidents and rollbacks with architecture standards, tests, code review and observability.
+- **VOLL** (2023 to now). Technology manager for the Banking, FinOps and Integrations platforms. Before that, tech lead of the payments platform used by several products: I led its move to an architecture that serves Banking as a Service and Cards as a Service, and cut production incidents and rollbacks with architecture standards, tests, code review and observability.
+  - **Fraud risk score:** built a purchase categorization model and an XGBoost model that scores the fraud risk of each purchase, an extra signal in the transaction's risk assessment. Each month it catches, on average, 3% to 4% of purchases that are confirmed as fraud.
 - **XP Inc.** (2021 to 2023). Fraud-prevention platform focused on authentication: facial biometrics, fingerprint and electronic signature. Scalable, secure APIs that helped cut fraud costs by about 15%. Mentor to other engineers.
 - **Squadra Tecnologia** (2018 to 2021). Tech lead of a .NET team: microservices, REST, GraphQL, RabbitMQ, Docker and CI/CD.
 - Postgraduate degrees in Distributed Software Architecture (PUC Minas) and Machine Learning Engineering (FIAP). Computer Engineering at UEMG.
@@ -17,7 +18,7 @@ Baselines before models, limitations written next to results, tests and CI from 
 
 ## Stack
 
-- **ML and LLM:** Python, PyTorch, TensorFlow/Keras, scikit-learn, LightGBM, MLflow, LangChain, Claude API, RAG.
+- **ML and LLM:** Python, PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, LightGBM, MLflow, LangChain, Claude API, RAG.
 - **Platform:** AWS, Azure, Terraform, Docker, GitHub Actions, CloudWatch.
 - **Services:** C# and .NET (my longest-running stack), FastAPI, Rust, SQL, messaging with Kafka and RabbitMQ.
 

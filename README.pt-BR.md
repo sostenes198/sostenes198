@@ -6,7 +6,8 @@ Engenheiro de software e de machine learning, com mais de 7 anos construindo pla
 
 ## Experiência
 
-- **Fintech** (2023 até hoje). Gerente de tecnologia das plataformas de Banking, FinOps e Integrações. Antes, líder técnico da plataforma de pagamentos usada por vários produtos: conduzi a mudança para uma arquitetura que atende Banking as a Service e Cards as a Service, e reduzi incidentes e rollbacks em produção com padrões de arquitetura, testes, code review e observabilidade.
+- **VOLL** (2023 até hoje). Gerente de tecnologia das plataformas de Banking, FinOps e Integrações. Antes, líder técnico da plataforma de pagamentos usada por vários produtos: conduzi a mudança para uma arquitetura que atende Banking as a Service e Cards as a Service, e reduzi incidentes e rollbacks em produção com padrões de arquitetura, testes, code review e observabilidade.
+  - **Score de risco de fraude:** criei um modelo de categorização de compras e um modelo preditivo com XGBoost que gera um score de risco para cada compra, uma avaliação a mais no risco de a transação ser fraudulenta. Por mês, ele pega em média de 3% a 4% de compras comprovadamente fraudulentas.
 - **XP Inc.** (2021 a 2023). Plataforma de prevenção a fraudes com foco em autenticação: biometria facial, impressão digital e assinatura eletrônica. APIs escaláveis e seguras que contribuíram para reduzir cerca de 15% dos custos com fraude. Mentor de outros engenheiros.
 - **Squadra Tecnologia** (2018 a 2021). Líder técnico de um time .NET: microsserviços, REST, GraphQL, RabbitMQ, Docker e CI/CD.
 - Pós-graduações em Arquitetura de Software Distribuído (PUC Minas) e Machine Learning Engineering (FIAP). Engenharia da Computação na UEMG.
@@ -17,7 +18,7 @@ Linha de base antes de modelo, limitações escritas ao lado dos resultados, tes
 
 ## Stack
 
-- **ML e LLM:** Python, PyTorch, TensorFlow/Keras, scikit-learn, LightGBM, MLflow, LangChain, Claude API, RAG.
+- **ML e LLM:** Python, PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, LightGBM, MLflow, LangChain, Claude API, RAG.
 - **Plataforma:** AWS, Azure, Terraform, Docker, GitHub Actions, CloudWatch.
 - **Serviços:** C# e .NET (minha stack mais longa), FastAPI, Rust, SQL, mensageria com Kafka e RabbitMQ.
 
